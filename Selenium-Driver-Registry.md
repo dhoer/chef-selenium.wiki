@@ -1,4 +1,4 @@
-In Selenium cookbook v3.x, drivers can now self register with selenium.  
+In Selenium cookbook v3.x, drivers can now self register with Selenium.  This allows developers to easily build their 3rd party driver cookbooks outside of Selenium cookbook.
 
 How the self register works:
 
