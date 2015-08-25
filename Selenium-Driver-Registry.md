@@ -7,7 +7,7 @@ How the self register works:
 3. The driver cookbook writes a `.driver` file to drivers subdirectory (e.g. `C:/selenium/drivers/chrome.driver`) that contains the following:
   * name - name of driver e.g. `ChromeDriver`
   * version - version of driver e.g. `1.0.0`
-  * arg - the argument - including -D option - to append to selenium-server-standalone.jar startup string (e.g. `-Dwebdriver.chrome.driver="C:/selenium/drivers/chromedriver/chromedriver.exe"`)
+  * arg - the argument including -D option to append to selenium-server-standalone.jar startup string (e.g. `-Dwebdriver.chrome.driver="C:/selenium/drivers/chromedriver/chromedriver.exe"`)
 4. During the selenium node installation, it will read in all of the `.driver` files appending the argument string to the selenium-server-standalone.jar startup string (e.g. `"C:\\Program Files (x86)\\Java\\jdk1.8.0_60\\bin\\java.exe" -jar "C:/selenium/server/selenium-server-standalone.jar" -role node -nodeConfig "C:/selenium/config/selenium_node.json" -Dwebdriver.chrome.driver="C:/selenium/drivers/chromedriver/chromedriver.exe" -log "C:/selenium/log/selenium_node.log"`).
 
 **Example chrome.driver file**
